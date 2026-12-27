@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Md Joy Parvez</h1>
-<h3 align="center">Full Stack Developer | Next.js • Node.js • TypeScript</h3>
+<h3 align="center">Full-Stack Developer | Next.js • Astro • React Native • Node.js • AI apps</h3>
 
 ---
 <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/cbeaa475-6c7e-476e-aee7-57b3f3bf2381" />
