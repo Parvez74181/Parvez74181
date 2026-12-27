@@ -10,7 +10,7 @@
 
 I'm a results-driven **Full Stack Web Developer** with 4+ years of experience building scalable, high-performance web applications for real clients and real users.
 
-I specialize in **Next.js, Django, Node.js, TypeScript, PostgreSQL, and modern UI systems**, with strong experience designing complete production-grade platforms — from authentication systems and dynamic pricing engines to finance management dashboards and role-based access control systems.
+I specialize in **Next.js, Astro, React Native, Node.js, Django, TypeScript and PostgreSQL**, with strong experience designing complete production-grade platforms — from pricing engines and finance dashboards to mobile apps and AI assistants.
 
 ---
 <div class='flex item-center justify-center'>
@@ -26,7 +26,51 @@ I specialize in **Next.js, Django, Node.js, TypeScript, PostgreSQL, and modern U
 
 ## 💼 Featured Projects
 
-### 🎓 Education Management Platform  
+More projects, and the reasons behind each tech choice: **[parvez-folio.vercel.app](https://parvez-folio.vercel.app)**
+
+### 📝 Assessment Platform — Infinity Exams  
+🔗 Live: https://infinityexams.com  
+
+- Multi-tenant platform for students, teachers and institutes  
+- React Native (Expo) app for taking exams and seeing results  
+- Gemini API turns existing PDFs into editable questions  
+- **Stack:** Next.js, React Native, Express, PostgreSQL, Drizzle ORM, Redis  
+
+---
+
+### 👕 Fashion E-Commerce — Casual Lovers  
+🔗 Live: https://casualloversbd.com  
+
+- Storefront, REST API and admin panel, built in 1 month  
+- Combo offers, flash sales, coupons and landing pages with their own checkout  
+- Cash on delivery with Steadfast and Pathao courier booking  
+- **Stack:** Astro, Preact, Express, PostgreSQL, Redis, BullMQ, React  
+- **Why Astro:** a shop is mostly content, so shoppers get finished HTML and JavaScript loads only where it is needed  
+
+---
+
+### 🤖 AI Sales Assistant — Bikri Kori AI  
+🔒 Internal product, used by Casual Lovers  
+
+- Answers customers in Bangla, Banglish and English on Messenger, Instagram and website chat, built in 1 month  
+- Checks every price and link against shop data before replying  
+- Drafts orders for the customer to confirm, and hands over to staff when needed  
+- **Stack:** Express, PostgreSQL, pgvector, Redis, BullMQ, Claude, Gemini and OpenAI APIs, React  
+- **Why three AI providers:** a model can be swapped by cost or quality, and another answers if one fails  
+
+---
+
+### 🏮 Home Decor Store — Lamu Home Decor  
+🔗 Live: https://lamuhomedecor.com  
+
+- Full Bangla store with an admin panel and ad landing pages, built in 10 days  
+- Edits are saved as drafts and go live only when published  
+- **Stack:** Astro, React, Cloudflare Workers, Cloudflare D1, Drizzle ORM  
+- **Why Cloudflare:** pages come straight from the CDN, so there is no server to maintain  
+
+---
+
+### 🎓 Education Management Platform — LinearEdu  
 🔗 Live: https://linearedu.com  
 
 - Role-based system (Admin, Teacher, Staff, Student)  
@@ -88,16 +132,22 @@ I specialize in **Next.js, Django, Node.js, TypeScript, PostgreSQL, and modern U
 ## 🛠 Tech Stack
 
 ### 🚀 Frontend
-Next.js • React.js • TypeScript • Tailwind CSS • Shadcn/UI • HeroUI  
+Next.js • React.js • Astro • Preact • TypeScript • Tailwind CSS • Shadcn/UI • HeroUI  
+
+### 📱 Mobile
+React Native • Expo
 
 ### ⚙️ Backend
-Node.js • Express.js • Django • Django REST Framework
+Node.js • Express.js • BullMQ • Django • Django REST Framework
 
 ### 🗄 Database
-PostgreSQL • MySQL • SqLite • MongoDB • Drizzle ORM • Prisma  
+PostgreSQL • pgvector • Redis • MySQL • SQLite • MongoDB • Drizzle ORM • Prisma  
 
 ### 🔐 Authentication
 Auth.js • BetterAuth • JWT • FireBase
+
+### 🤖 AI
+Claude API • Gemini API • OpenAI API
 
 ### 🧰 Tools
 Git • Docker • Figma • Postman • Vercel • Cloudflare • Hostinger
