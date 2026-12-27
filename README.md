@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-I'm a results-driven **Full Stack Web Developer** with 4+ years of experience building scalable, high-performance web applications for real clients and real users.
+I'm a results-driven **Full Stack Web Developer** with 3+ years of experience building scalable, high-performance web applications for real clients and real users.
 
 I specialize in **Next.js, Astro, React Native, Node.js, Django, TypeScript and PostgreSQL**, with strong experience designing complete production-grade platforms — from pricing engines and finance dashboards to mobile apps and AI assistants.
 
